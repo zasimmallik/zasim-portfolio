@@ -77,16 +77,16 @@ I believe the best way to master engineering is by shipping real software. Every
 ## 4. Professional Experience
 
 ### Founder & AI SaaS Developer | Zeraql & Rizmiq
-- **Period:** 2025 – Present
+- **Period:** 2026 – Present
 - **Summary:** Building proprietary AI-driven SaaS products from the ground up. Leading development on Zeraql and Rizmiq across product ideation, context engineering, LLM integration, frontend, backend, database architecture, and production deployment.
 
-### Full-Stack Web Developer | Independent
-- **Period:** 2024 – Present
-- **Summary:** Owned full-stack web applications end to end using React, Next.js, Node.js, PostgreSQL, and Prisma. Handled architecture decisions, REST API design, authentication, payment integration, and cloud deployment.
+### Forward Deployed Engineer | Independent
+- **Period:** 2026 – Present
+- **Summary:** Partnering directly with clients and teams to scope, architect, and deploy production AI and full-stack software systems. Bridging real-world operational workflows with rapid end-to-end engineering, LLM integration, and cloud delivery.
 
-### Junior Frontend Developer | Programming Hero
-- **Period:** 2022 – 2023
-- **Summary:** Worked on responsive UIs, web accessibility, and maintainable component architecture in a collaborative engineering environment.
+### Full-Stack Web Developer | Independent
+- **Period:** 2022 – 2025
+- **Summary:** Owned full-stack web applications end to end using React, Next.js, Node.js, PostgreSQL, and Prisma. Handled architecture decisions, REST API design, authentication, payment integration, and cloud deployment.
 
 ---
 

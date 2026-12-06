@@ -172,25 +172,25 @@ const ExperienceSection = () => {
       icon: Cpu,
       title: "Founder & AI SaaS Developer",
       company: "Zeraql & Rizmiq",
-      period: "2025 – Present",
+      period: "2026 – Present",
       description:
         "Architecting and building two AI-native SaaS platforms from the ground up. Leading end-to-end product engineering across system architecture, LLM orchestration, full-stack implementation, and production infrastructure.",
     },
     {
       icon: Layers,
-      title: "Full-Stack Web Developer",
+      title: "Forward Deployed Engineer",
       company: "Independent",
-      period: "2024 – Present",
+      period: "2026 – Present",
       description:
-        "Delivered full-stack web applications end to end using React, Next.js, Node.js, PostgreSQL, and Prisma. Owned the complete engineering lifecycle from database modeling and API design to authentication and cloud deployment.",
+        "Partnering directly with clients and teams to scope, architect, and deploy production AI and full-stack software systems. Bridging real-world operational workflows with rapid end-to-end engineering, LLM integration, and cloud delivery.",
     },
     {
       icon: Code2,
-      title: "Junior Frontend Developer",
-      company: "Programming Hero",
-      period: "2022 – 2023",
+      title: "Full-Stack Web Developer",
+      company: "Independent",
+      period: "2022 – 2025",
       description:
-        "Built responsive, accessible user interfaces and reusable component systems. Developed a strong foundation in clean, maintainable code, modern frontend workflows, and collaborative software development.",
+        "Delivered full-stack web applications end to end using React, Next.js, Node.js, PostgreSQL, and Prisma. Owned the complete engineering lifecycle from database modeling and API design to authentication and cloud deployment.",
     },
   ];
 

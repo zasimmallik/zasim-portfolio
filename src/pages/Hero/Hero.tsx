@@ -162,7 +162,7 @@ export const activeProjects: Startup[] = [
 export default function Hero() {
   const words = [
     "Software Engineer",
-    "Full-Stack Engineer",
+    "Forward Deployed Engineer",
     "AI SaaS Founder",
   ];
 

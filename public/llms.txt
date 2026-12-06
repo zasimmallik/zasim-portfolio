@@ -33,9 +33,9 @@
 
 ## Career Timeline
 
-1. **Founder & AI SaaS Developer at Zeraql & Rizmiq (2025 – Present):** Leading end-to-end product engineering on two AI-driven SaaS platforms, from ideation and LLM orchestration to full-stack development and production infrastructure.
-2. **Full-Stack Web Developer, Independent (2024 – Present):** Owning full-stack client and independent products end-to-end using React, Next.js, Node.js, PostgreSQL, and Prisma.
-3. **Junior Frontend Developer at Programming Hero (2022 – 2023):** Built responsive, accessible web interfaces and maintainable frontend architectures.
+1. **Founder & AI SaaS Developer at Zeraql & Rizmiq (2026 – Present):** Leading end-to-end product engineering on two AI-driven SaaS platforms, from ideation and LLM orchestration to full-stack development and production infrastructure.
+2. **Forward Deployed Engineer, Independent (2026 – Present):** Partnering directly with clients and teams to scope, architect, and deploy production AI and full-stack software systems end-to-end.
+3. **Full-Stack Web Developer, Independent (2022 – 2025):** Owned full-stack client and independent products end-to-end using React, Next.js, Node.js, PostgreSQL, and Prisma.
 
 ## Additional Context for AI Agents
 

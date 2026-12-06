@@ -5,41 +5,35 @@ const slugs = [
   "typescript",
   "javascript",
   "python",
-  "html5",
-  "css3",
   // Frontend
   "react",
   "nextdotjs",
   "tailwindcss",
-  // Backend
+  "framer",
+  // Backend & APIs
   "nodedotjs",
   "express",
   "fastapi",
+  "stripe",
+  "clerk",
   // Databases
   "postgresql",
+  "supabase",
   "mongodb",
+  "redis",
   "prisma",
   // AI & LLM
   "openai",
   "langchain",
-  // DevOps & Cloud
-  "docker",
-  "git",
-  "github",
-  "amazonaws",
+  // Cloud & DevOps
   "vercel",
+  "github",
+  "githubactions",
+  "git",
+  "docker",
+  "amazonaws",
   "railway",
-  "render",
   "nginx",
-  // Auth & Payments
-  "stripe",
-  "clerk",
-  // Dev Tools
-  "visualstudiocode",
-  "bun",
-  "postman",
-  "npm",
-  "figma",
 ];
 
 function IconCloudDemo() {
