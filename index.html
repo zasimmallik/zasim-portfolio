@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="dark" style="overflow-x: clip;">
+<html lang="en" style="overflow-x: clip;">
 
 <head>
   <meta charset="UTF-8" />
@@ -11,13 +11,13 @@ html, body { overflow-x: clip; }
     (function () {
       try {
         var t = localStorage.getItem('theme');
-        if (t === 'light') {
-          document.documentElement.classList.remove('dark');
-        } else {
+        if (t === 'dark') {
           document.documentElement.classList.add('dark');
+        } else {
+          document.documentElement.classList.remove('dark');
         }
       } catch (e) {
-        document.documentElement.classList.add('dark');
+        document.documentElement.classList.remove('dark');
       }
     })();
   </script>
@@ -40,7 +40,7 @@ html, body { overflow-x: clip; }
   <meta name="creator" content="Zasim Mallik" />
   <meta name="publisher" content="Zasim Mallik" />
   <meta name="application-name" content="Zasim Mallik Portfolio" />
-  <meta name="theme-color" content="#050507" />
+  <meta name="theme-color" content="#DFE4EC" />
   <meta name="theme-color" media="(prefers-color-scheme: light)" content="#DFE4EC" />
   <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#050507" />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />

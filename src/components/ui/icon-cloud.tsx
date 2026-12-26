@@ -64,7 +64,7 @@ export default function IconCloud({
   const [shouldFetch, setShouldFetch] = useState(false);
   const containerRef = useRef<HTMLDivElement>(null);
   const { theme, resolvedTheme } = useTheme();
-  const currentTheme = resolvedTheme || theme || "dark";
+  const currentTheme = resolvedTheme || theme || "light";
 
   useEffect(() => {
     const el = containerRef.current;
